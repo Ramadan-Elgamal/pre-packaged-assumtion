@@ -1,0 +1,2 @@
+IMDB_LINK = "https://www.imdb.com/title/tt30476518/?ref_=ttqu_ov_bk"
+TMDB_LINK = "https://www.themoviedb.org/movie/1278101"
