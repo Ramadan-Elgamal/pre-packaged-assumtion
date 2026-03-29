@@ -21,8 +21,6 @@ fonts:
 
 ---
 
-## layout: default
-
 <div class="slide-shell split">
   <div>
     <p class="kicker fade-item">Opening</p>
@@ -36,7 +34,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell center-wrap">
   <p class="kicker fade-item">Liu</p>
@@ -45,7 +42,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell split">
   <div>
@@ -59,7 +55,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell center-wrap">
   <p class="kicker fade-item">Turning Point</p>
@@ -68,7 +63,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell split">
   <div>
@@ -82,7 +76,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell">
   <p class="kicker fade-item">Pre-packaged Assumption</p>
@@ -91,7 +84,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell split">
   <div>
@@ -106,7 +98,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell">
   <p class="kicker fade-item">Looking Glass Self</p>
@@ -115,7 +106,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell split">
   <div>
@@ -130,7 +120,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell center-wrap">
   <p class="kicker fade-item">Weight Of A Look</p>
@@ -139,7 +128,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell">
   <p class="kicker fade-item">Now</p>
@@ -148,7 +136,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell">
   <p class="kicker fade-item">Truth</p>
@@ -157,7 +144,6 @@ fonts:
 
 ---
 
-## layout: default
 
 <div class="slide-shell center-wrap">
   <p class="script-copy fade-item">So...</p>
